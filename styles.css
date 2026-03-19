@@ -1,0 +1,42 @@
+body{
+    background-color: burlywood;
+}
+img{
+    width: 500px;
+    height: 250px;
+    align-items: center;
+    padding: 100px;
+}
+.card{
+    background-color: white;
+    border-radius: 10px;
+    align-items: center;
+    margin: 250px;
+}
+.Preparation{
+    border-radius: 10px;
+    padding: 10px;
+    background-color: pink;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+h2{
+    font-size: larger;
+    color: brown;
+}
+h1{
+    text-align: center;
+}
+table{
+width: 100%;
+border-collapse: collapse;
+}
+th, td{
+    padding: 10px;
+    border-bottom: 1px solid darkgoldenrod;
+}
+
+
+
+
